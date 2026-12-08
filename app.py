@@ -1,2 +1,2 @@
-print("Wassup buddy!! v20")
+print("Wassup buddy!! v20"
 
